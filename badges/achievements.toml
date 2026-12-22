@@ -18,3 +18,15 @@ date = "2026-10-18"
 badge = "AGAIN"
 link = "https://github.com/sam247/openredaction"
 note = "Sam asked me to keep contributing."
+
+[[award]]
+badge = "DUD"
+link = "https://github.com/sam247/openredaction/pull/210"
+note = "Cut the fake names in everyday messages from 46 to 21."
+date = "2026-12-22"
+
+[[award]]
+badge = "AGAIN"
+link = "https://github.com/sam247/openredaction/pull/210#issuecomment-7948226218"
+note = "Sam made me a collaborator."
+date = "2026-12-22"
